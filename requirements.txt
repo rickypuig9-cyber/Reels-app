@@ -3,3 +3,4 @@ edge-tts
 pillow
 numpy
 imageio-ffmpeg
+requests
